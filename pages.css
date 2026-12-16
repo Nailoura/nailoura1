@@ -1,0 +1,21 @@
+/* استایل صفحات داخلی خدمات؛ هماهنگ با تم کرم، صورتی و قهوه‌ای Nailoura */
+.detail-page { min-height:100vh; display:flex; flex-direction:column; }
+.detail-main { flex:1; padding-top:20px; padding-bottom:60px; }
+.back-link { color:#986078; text-decoration:none; font-size:13px; font-weight:700; }
+.detail-card { max-width:760px; margin:26px auto; padding:clamp(24px,5vw,54px); background:#f5e1e2; border:1px solid #e8c6cf; border-radius:24px; box-shadow:0 12px 35px rgba(80,45,53,.07); }
+.detail-eyebrow { color:#b96f91; letter-spacing:3px; font:700 11px Georgia,serif; }
+.detail-card h1 { margin:12px 0; font-size:clamp(25px,4vw,36px); color:#2f2222; }
+.detail-lead { color:#634d52; font-size:16px; line-height:2; }
+.detail-divider { height:2px; width:100%; margin:22px 0; background:linear-gradient(90deg,transparent,#e9aeca,transparent); }
+.detail-card p { line-height:2; color:#6b555a; }
+.detail-input { display:block; width:100%; max-width:440px; margin:18px 0; border:1px solid #d99ab3; border-radius:13px; padding:13px 15px; background:#fff9f7; color:#39272b; font:inherit; }
+.detail-result { font-weight:700; color:#995675 !important; }
+.detail-preview { display:block; max-width:220px; max-height:220px; object-fit:contain; border-radius:16px; margin:12px 0; }
+.detail-list { line-height:2.2; color:#6b555a; }
+.detail-actions { display:flex; align-items:center; flex-wrap:wrap; gap:14px; margin-top:28px; }
+.detail-cta { display:inline-flex; width:auto; min-width:180px; justify-content:center; text-decoration:none; }
+.detail-secondary { color:#8f5870; font-weight:700; text-decoration:none; }
+.mini-gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:22px 0; }
+.gallery-tile { min-height:100px; display:grid; place-items:center; border-radius:16px; color:#85506a; font-family:Georgia,serif; font-size:20px; background:linear-gradient(145deg,#fff8f4,#e8bdcc); border:1px solid #e5c4ce; }
+.detail-footer { text-align:center; background:#332321; color:#fff1f2; padding:22px; font:700 16px Georgia,serif; }
+.detail-footer span { display:block; margin-top:6px; font:normal 11px sans-serif; color:#d7b8bf; }

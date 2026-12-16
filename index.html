@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2ed">
+  <meta name="description" content="رزرو آنلاین خدمات ناخن Nailoura">
+  <title>Nailoura | رزرو آنلاین خدمات ناخن</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- نوار بالایی: دکمه رزرو سریع و لوگوی متنی/تصویری برند -->
+  <header class="site-header" id="top">
+    <a class="quick-book" href="#booking" aria-label="رفتن به فرم رزرو">رزرو نوبت</a>
+<h1 id="services-title">Nailoura</h1>
+    <!-- لوگوی برند از مسیر PNG قابل جایگزینی است؛ مسیر در config.js تعریف شده. -->
+    <a class="brand-mark" href="#top" aria-label="Nailoura، صفحه اصلی">
+      <img class="brand-logo" data-image="logo" alt="لوگوی Nailoura">
+      <span class="brand-fallback" aria-hidden="true">Nailoura</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- بخش خدمات/میانبرها: هر کارت یکی از قابلیت‌های دمو را اجرا می‌کند -->
+    <section class="services-section page-shell" aria-labelledby="services-title">
+      <div class="section-heading">
+        <span class="section-heading__line"></span>
+        <div class="brand-heading"><h1 id="services-title">خدمات ما</h1<p></p></div>
+        <span class="section-heading__line"></span>
+      </div>
+
+      <div class="services-grid">
+        <!-- هر کارت یک لینک مستقل است و صفحه مقصد آن در پوشه pages قرار دارد. -->
+        <a class="service-card" href="pages/reminder.html" aria-label="رفتن به صفحه یادآوری ترمیم">
+          <span class="service-card__icon"><img data-image="service-reminder" alt="" loading="lazy"></span>
+          <span>یادآوری ترمیم</span>
+        </a>
+        <a class="service-card" href="pages/gallery.html" aria-label="رفتن به صفحه گالری مدل‌ها">
+          <span class="service-card__icon"><img data-image="service-gallery" alt="" loading="lazy"></span>
+          <span>گالری مدل‌ها</span>
+        </a>
+        <a class="service-card" href="pages/upload.html" aria-label="رفتن به صفحه ارسال عکس">
+          <span class="service-card__icon"><img data-image="service-upload" alt="" loading="lazy"></span>
+          <span>ارسال عکس</span>
+        </a>
+        <a class="service-card" href="pages/home.html" aria-label="رفتن به صفحه صفحه اصلی">
+          <span class="service-card__icon"><img data-image="service-home" alt="" loading="lazy"></span>
+          <span>صفحه اصلی</span>
+        </a>
+        <a class="service-card" href="pages/care.html" aria-label="رفتن به صفحه راهنمای مراقبت">
+          <span class="service-card__icon"><img data-image="service-care" alt="" loading="lazy"></span>
+          <span>راهنمای مراقبت</span>
+        </a>
+        <a class="service-card" href="pages/club.html" aria-label="رفتن به صفحه باشگاه مشتریان">
+          <span class="service-card__icon"><img data-image="service-club" alt="" loading="lazy"></span>
+          <span>باشگاه مشتریان</span>
+        </a>
+        <a class="service-card" href="pages/packages.html" aria-label="رفتن به صفحه پکیج‌های مناسبتی">
+          <span class="service-card__icon"><img data-image="service-packages" alt="" loading="lazy"></span>
+          <span>پکیج‌های مناسبتی</span>
+        </a>
+        <a class="service-card" href="pages/pedicure.html" aria-label="رفتن به صفحه پدیکور">
+          <span class="service-card__icon"><img data-image="service-pedicure" alt="" loading="lazy"></span>
+          <span>پدیکور</span>
+        </a>
+        <a class="service-card" href="pages/nail-extension.html" aria-label="رفتن به صفحه کاشت و ژلیش">
+          <span class="service-card__icon"><img data-image="service-nail-extension" alt="" loading="lazy"></span>
+          <span>کاشت و ژلیش</span>
+        </a>
+        <a class="service-card" href="pages/manicure.html" aria-label="رفتن به صفحه مانیکور و ریموو">
+          <span class="service-card__icon"><img data-image="service-manicure" alt="" loading="lazy"></span>
+          <span>مانیکور و ریموو</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- عنوان رزرو بین دو خط صورتی، مطابق طرح مرجع -->
+    <div class="section-heading section-heading--booking page-shell">
+      <span class="section-heading__line"></span>
+      <h2>رزرو نوبت</h2>
+      <span class="section-heading__line"></span>
+    </div>
+
+    <!-- بخش اصلی رزرو: تصویر تزئینی، فرم درخواست و اطلاعات پرداخت -->
+    <section class="booking-section" id="booking" aria-labelledby="booking-title">
+      <div class="booking-layout page-shell">
+        <!-- تصویر تزئینی دست و لاک؛ صرفاً برای نزدیک شدن به حس بصری طرح اصلی -->
+        <div class="booking-art" aria-hidden="true">
+          <img data-image="nailArt" alt="تصویر تزئینی طراحی ناخن" loading="lazy">
+          <span class="sparkle sparkle--one">✦</span>
+          <span class="sparkle sparkle--two">✧</span>
+          <span class="sparkle sparkle--three">✦</span>
+        </div>
+
+        <!-- فرم رزرو؛ در دمو اطلاعات فقط در مرورگر پردازش می‌شوند -->
+        <div class="booking-form-wrap">
+          <div class="form-intro">
+            <h2 id="booking-title">برای رزرو نوبت اطلاعات زیر را وارد کنید:</h2>
+            <p>بعد از بررسی درخواست، برای هماهنگی نهایی با شما تماس می‌گیریم.</p>
+          </div>
+
+          <form id="bookingForm" class="booking-form">
+            <div class="form-grid">
+              <label class="field">
+                <span class="sr-only">نام و نام خانوادگی</span>
+                <input id="fullName" name="fullName" type="text" placeholder="نام و نام خانوادگی" autocomplete="name" required minlength="3">
+              </label>
+
+              <label class="field">
+                <span class="sr-only">شماره تماس</span>
+                <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="شماره تماس" autocomplete="tel" required>
+              </label>
+
+              <!-- انتخاب خدمات به شکل منوی بازشونده با امکان انتخاب چند مورد -->
+              <div class="service-picker field field--wide">
+                <button class="picker-trigger" id="servicePickerToggle" type="button" aria-expanded="false" aria-controls="servicePickerPanel">
+                  <span id="servicePickerText">انتخاب خدمات</span>
+                  <span class="picker-chevron" aria-hidden="true">⌄</span>
+                </button>
+                <div class="picker-panel" id="servicePickerPanel" hidden>
+                  <label><input type="checkbox" name="services" value="کاشت و ژلیش"> کاشت و ژلیش</label>
+                  <label><input type="checkbox" name="services" value="مانیکور و ریموو"> مانیکور و ریموو</label>
+                  <label><input type="checkbox" name="services" value="پدیکور"> پدیکور</label>
+                  <label><input type="checkbox" name="services" value="ترمیم ناخن"> ترمیم ناخن</label>
+                  <label><input type="checkbox" name="services" value="ژلیش طبیعی"> ژلیش طبیعی</label>
+                </div>
+              </div>
+
+              <label class="field">
+                <span class="sr-only">تاریخ نوبت</span>
+                <input id="bookingDate" name="bookingDate" type="date" required aria-label="تاریخ نوبت">
+              </label>
+
+              <label class="field">
+                <span class="sr-only">ساعت نوبت</span>
+                <select id="bookingTime" name="bookingTime" required aria-label="ساعت نوبت">
+                  <option value="" selected disabled>ساعت نوبت</option>
+                  <option>۱۰:۰۰</option>
+                  <option>۱۱:۳۰</option>
+                  <option>۱۳:۰۰</option>
+                  <option>۱۴:۳۰</option>
+                  <option>۱۶:۰۰</option>
+                  <option>۱۷:۳۰</option>
+                  <option>۱۹:۰۰</option>
+                </select>
+              </label>
+
+              <!-- ورودی عکس نمونه ناخن؛ پیش‌نمایش فایل در جاوااسکریپت نمایش داده می‌شود -->
+              <label class="field field--wide upload-field" for="nailPhoto">
+                <span>آپلود عکس ناخن فعلی</span>
+                <input id="nailPhoto" name="nailPhoto" type="file" accept="image/*">
+                <span class="upload-arrow" aria-hidden="true">↗</span>
+              </label>
+            </div>
+
+            <div class="file-preview" id="filePreview" hidden>
+              <img id="filePreviewImage" alt="پیش‌نمایش عکس انتخاب‌شده">
+              <span id="filePreviewName"></span>
+              <button type="button" id="removePhoto" aria-label="حذف عکس">×</button>
+            </div>
+
+            <!-- وضعیت انتخاب‌شده از کارت‌های بالای صفحه نیز در این قسمت نشان داده می‌شود -->
+            <div class="selected-services" id="selectedServices" aria-live="polite"></div>
+
+            <button class="submit-button" type="submit">ارسال درخواست</button>
+            <p class="form-note">ثبت درخواست به معنی تأیید قطعی نوبت نیست.</p>
+          </form>
+        </div>
+
+        <!-- ستون اطلاعات و انتخاب نوع پرداخت -->
+        <aside class="booking-info" aria-labelledby="info-title">
+          <h2 id="info-title">اطلاعات</h2>
+          <p class="info-description">برای رزرو نوبت، یکی از روش‌های زیر را انتخاب کنید.</p>
+
+          <div class="payment-options" role="radiogroup" aria-label="روش پرداخت">
+            <label class="payment-option">
+              <input type="radio" name="payment" value="بیعانه" checked form="bookingForm">
+              <span>پرداخت بیعانه</span>
+              <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M3 8h26v12H3zM6 8l3-5h14l3 5M7 13h8M20 13h5"/></svg>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="پرداخت کامل" form="bookingForm">
+              <span>پرداخت کامل</span>
+              <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M3 3h26v18H3zM8 12l5 4L24 7"/></svg>
+            </label>
+          </div>
+
+          <div class="cancel-note">
+            <span class="cancel-note__icon">!</span>
+            <p>در صورت لغو نوبت، بیعانه بازگردانده نمی‌شود.</p>
+          </div>
+
+          <p class="demo-disclaimer">این نسخه نمایشی است؛ پرداخت آنلاین واقعی انجام نمی‌شود.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- فوتر تیره با راه‌های ارتباطی و لینک‌های اجتماعی -->
+  <footer class="site-footer">
+    <div class="footer-layout page-shell">
+      <div class="footer-brand">
+        <img class="footer-logo" data-image="logo" alt="لوگوی Nailoura">
+        <strong>Nailoura</strong>
+        <span class="footer-brand__rule"></span>
+        <p>زیبایی با ظرافت</p>
+      </div>
+
+      <div class="footer-contact">
+        <h2>ما را دنبال کنید</h2>
+        <!-- اطلاعات تماس نمونه‌اند و به‌راحتی می‌توان آن‌ها را با اطلاعات واقعی جایگزین کرد. -->
+        <a href="tel:09937939903" dir="ltr">۰۹۹۳۷۹۳۹۹۰۳</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" dir="ltr">nailoura__۱۴۲۸</a>
+      </div>
+
+      <div class="footer-social">
+        <h2>راه‌های ارتباطی</h2>
+        <div class="social-links">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام">
+            <img data-image="social-instagram" alt="اینستاگرام" loading="lazy">
+          </a>
+          <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="تلگرام">
+            <img data-image="social-telegram" alt="تلگرام" loading="lazy">
+          </a>
+          <a href="#booking" aria-label="رزرو آنلاین" class="social-cube"><img data-image="social-booking" alt="رزرو آنلاین" loading="lazy"></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-copy">© تمامی حقوق برای Nailoura محفوظ است.</p>
+  </footer>
+
+  <!-- پنجره‌های راهنما/گالری/پکیج با محتوای نمایشی -->
+  <dialog class="site-dialog" id="infoDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="بستن پنجره">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <!-- پیام کوتاه برای بازخورد عملیات -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
